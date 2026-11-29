@@ -59,7 +59,10 @@ class TomTomMapViewSaverTest {
         assertSame(TomTomMapDesign.Satellite, roundTrip(TomTomMapViewSaver().createSaver(), state).mapDesignType)
     }
 
-    private fun assertCommon(restored: com.mapconductor.core.map.MapViewStateInterface<*>, id: String) {
+    private fun assertCommon(
+        restored: com.mapconductor.core.map.MapViewStateInterface<*>,
+        id: String,
+    ) {
         assertEquals(id, restored.id)
         assertEquals(false, restored.uiSettings.rotateGesture)
         assertEquals(false, restored.uiSettings.tiltGesture)

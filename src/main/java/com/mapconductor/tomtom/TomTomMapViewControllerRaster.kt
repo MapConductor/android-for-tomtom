@@ -194,4 +194,3 @@ internal fun TomTomMapViewController.styleLoadingCallback(tag: String) =
             android.util.Log.e("TomTomRaster", "loadStyle failed ($tag): $failure")
         }
     }
-
