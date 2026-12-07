@@ -44,6 +44,12 @@ android {
         compose = true
     }
 
+    lint {
+        // TomTom Orbis SDK は公開クラス（Polygon / Polyline / TomTomMap など）にも
+        // @RestrictTo(LIBRARY_GROUP) を付けているため、使うだけで RestrictedApi になる。
+        disable += "RestrictedApi"
+    }
+
     buildTypes {
         debug {
             isMinifyEnabled = false

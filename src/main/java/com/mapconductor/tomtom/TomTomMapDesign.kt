@@ -34,10 +34,10 @@ sealed class TomTomMapDesign(
     val styleDescriptor: StyleDescriptor,
     override val attributionRules: List<AttributionRule> = emptyList(),
 ) : TomTomMapDesignType {
-    /** 既定（ブラウジング）スタイル。 */
     /** ベースマップ無し。背景色だけのスタイル（core の同梱アセット）。 */
     object None : TomTomMapDesign("none", StyleDescriptor(Uri.parse(BlankMapStyle.ASSET_URI)))
 
+    /** 既定（ブラウジング）スタイル。 */
     object Standard : TomTomMapDesign("standard", StandardStyles.TomTomMaps.BROWSING)
 
     /** ナビゲーション向けスタイル。 */

@@ -181,7 +181,10 @@ object TomTomStyleComposer {
                 }
             } else {
                 sources
-                    .put("mc-base-raster", rasterSource(String.format(BASE_RASTER_TILES, apiKey), TILE_SIZE, null, null))
+                    .put(
+                        "mc-base-raster",
+                        rasterSource(String.format(BASE_RASTER_TILES, apiKey), TILE_SIZE, null, null),
+                    )
 
                 // 可視ベース地図（ラスタ）は最下層付近（"background" の直後）に挿入し、
                 // ラベル/オーバーレイ/マーカーがその上に来るようにする。

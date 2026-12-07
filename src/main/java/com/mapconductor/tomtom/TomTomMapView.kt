@@ -185,7 +185,6 @@ fun TomTomMapView(
                 }
                 mapController.setMapClickListener(onMapClick)
                 mapController.setMapLongClickListener(onMapLongClick)
-                cameraRestriction?.let { mapController.setCameraRestriction(it) }
                 // 大量マーカーをラスタタイル化するため、マーカータイル用ラスタレイヤーの
                 // 実体化（スタイル合成 + loadStyle）を配線する。
                 mapController.setupMarkerTileRaster(
@@ -233,6 +232,7 @@ fun TomTomMapView(
         },
         style = style,
         onStyleDiagnostics = onStyleDiagnostics,
+        cameraRestriction = cameraRestriction,
         content = content,
     )
 }
