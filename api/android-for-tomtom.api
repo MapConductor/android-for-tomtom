@@ -174,7 +174,7 @@ public final class com.mapconductor.tomtom.TomTomMapViewSaver extends com.mapcon
   public com.mapconductor.core.map.MapViewStateInterface createState(java.lang.String, android.os.Bundle, com.mapconductor.core.map.MapCameraPosition);
   public java.lang.String getStateId(com.mapconductor.core.map.MapViewStateInterface);
 }
-public final class com.mapconductor.tomtom.TomTomMapViewScope extends com.mapconductor.compose.MapViewScope {
+public final class com.mapconductor.tomtom.TomTomMapViewScope extends com.mapconductor.core.map.MapViewScope {
   public com.mapconductor.tomtom.TomTomMapViewScope();
 }
 public final class com.mapconductor.tomtom.TomTomMapViewState extends com.mapconductor.core.map.MapViewState<com.mapconductor.core.map.MapDesignTypeInterface<java.lang.String>> implements com.mapconductor.tomtom.TomTomMapViewStateInterface {
